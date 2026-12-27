@@ -11,6 +11,7 @@ test planning, test case design and execution, and defect reporting.
 | Passed / Failed | 56 / 3 |
 | Bugs reported | 2 confirmed + 1 suggestion |
 | Environment | Google Chrome 159.0.8154.113, Windows |
+| Defect tracking | Jira (free plan): 3 work items, see screenshots/jira-board.png |
 
 ## Scope
 
@@ -33,6 +34,15 @@ test planning, test case design and execution, and defect reporting.
 | [BUG-01](bug_reports/BUG-01-checkout-with-empty-cart.md) | Checkout can be completed with an empty cart | Medium |
 | [BUG-02](bug_reports/BUG-02-blank-first-name-receipt.md) | Space-only First Name accepted; receipt has no first name | Low |
 | [BUG-03](bug_reports/BUG-03-numeric-first-name-accepted.md) | Numeric-only First Name accepted (suggestion) | Low |
+
+## Jira
+
+The same defects were logged in Jira using a team-managed Bug tracking board
+(SQSDQA-1 to SQSDQA-3), with priority, reproduction steps and attached evidence.
+
+![Jira board](screenshots/jira-board.png)
+
+![SQSDQA-1 detail](screenshots/jira-bug-01-detail.png)
 
 ## Project Structure
 
