@@ -17,11 +17,13 @@ User is logged in as standard_user and the cart is empty
 ## Steps to Reproduce
 1. Open https://www.saucedemo.com
 2. Log in as standard_user / secret_sauce
-3. Make sure the cart is empty
+Click the menu icon and click "Reset App State" to make sure the cart is empty.
 4. Click the cart icon
 5. Click the "Checkout" button
 6. Fill First Name, Last Name and Postal Code, then click "Continue"
 7. Observe the "Checkout: Overview" page
+8. Click the "Finish" button
+9. Observe the page
 
 ## Expected Result
 Checkout is blocked when the cart is empty (button disabled or an error
